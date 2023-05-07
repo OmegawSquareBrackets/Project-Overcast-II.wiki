@@ -1,3 +1,4 @@
 **- Sequence of Events**
 
-The first 'well' appeared at some point during the 1960s on the estate of a local business man in the lowlands of Great Britain. The cavity measured approximately 20 meters in diameter and excreted a thick metallic black liquid in such quantities that it kept the pit's true depth unknown.
+The first 'well' appeared at some point in the mid 60s, on a vast estate located in the lowlands of Britain. The cavity excreted a thick metallic liquid in such high quantities that it obscured the pit's true depth. The land owner, a wealthy businessman, believing this to be a valuable mercury deposit had samples taken to measure determine its purity. Results found it wasn't mercury but in fact a completely undiscovered compound.
+
