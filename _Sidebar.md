@@ -1,10 +1,13 @@
 ### [Overcast Lore Repository](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki)
+
+* **Notable Events (Timeline Order)**
+
 * **Entities**
 
 * **Factions**
 
 * **Locations**
 
-* **Notable Events (Timeline Order)**
+
 
 * **Misc**
