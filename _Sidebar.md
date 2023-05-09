@@ -6,15 +6,10 @@
     *
     *
 
-* **Characters**
-
-    *
-    *
-    *
-
 * **Entities**
-     * []()
-     * [The Drowned](The-Drowned)
+     * 
+          * [The Demdrakt](The-Demdrakt)
+          * [Drowners](Drowners)
 
 * **Factions**
      * [Symbion](Symbion)
