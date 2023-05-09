@@ -2,7 +2,18 @@
 
 * **Notable Events (Timeline Order)**
 
+    *
+    *
+    *
+
+* **Characters**
+
+    *
+    *
+    *
+
 * **Entities**
+     * []()
      * [The Drowned](The-Drowned)
 
 * **Factions**
@@ -15,5 +26,5 @@
      *
 
 * **Misc**
-     * [Original Wiki](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki)
      * [Draft Timeline](Draft-Timeline)
+     * [Original Wiki](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki)
