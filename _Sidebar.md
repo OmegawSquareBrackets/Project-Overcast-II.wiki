@@ -2,13 +2,13 @@
 
 * **Notable Events (Timeline Order)**
 
-    *
-    *
-    *
+     *
+     *
+     *
 
 * **Entities**
-          * [The Demdrakt](The-Demdrakt)
-          * [Drowners](Drowners)
+     * [The Demdrakt](The-Demdrakt)
+     * [Drowners](Drowners)
 
 * **Factions**
      * [Symbion](Symbion)
