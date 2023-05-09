@@ -7,7 +7,6 @@
     *
 
 * **Entities**
-     * 
           * [The Demdrakt](The-Demdrakt)
           * [Drowners](Drowners)
 
