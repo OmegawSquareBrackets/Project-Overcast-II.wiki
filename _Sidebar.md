@@ -10,10 +10,9 @@
      * [Remonition Directive](Remonition-Directive)
      * [Aultas Foundation](Aultas-Foundation)
      
-
 * **Locations**
 
-
+     *
 
 * **Misc**
      * [Original Wiki](https://github.com/OmegawSquareBrackets/Project-Overcast/wiki)
