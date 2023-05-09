@@ -6,6 +6,10 @@
      * [The Drowned](The-Drowned)
 
 * **Factions**
+     * [Symbion](Symbion)
+     * [Remonition Directive](Remonition-Directive)
+     * [Aultas Foundation](Aultas-Foundation)
+     
 
 * **Locations**
 
